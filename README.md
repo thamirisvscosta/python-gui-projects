@@ -1,4 +1,4 @@
-# Python GUI Projects 🖥️
+# Python GUI Projects 
 
 This repository stores the desktop applications I've built using Python. My main goal here is to create functional interfaces that are clean and easy to use.
 
